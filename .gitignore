@@ -1,0 +1,42 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large model files (if needed, upload separately or use Git LFS)
+*.h5
+*.pkl
+*.joblib
+
+# Flask
+instance/
+.webassets-cache
+
+# Uploads directory (optional - exclude user uploads)
+uploads/
+
+# Environment variables
+.env
+.env.local
